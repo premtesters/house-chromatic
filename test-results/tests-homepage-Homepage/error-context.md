@@ -1,0 +1,119 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link "SearchHounds" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - heading "SearchHounds" [level=1] [ref=e6]:
+        - img [ref=e7]
+        - text: SearchHounds
+  - article [ref=e10]:
+    - generic [ref=e11]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: mealexpress.com
+          - generic [ref=e18]: is parked free, courtesy of Godaddy.com
+        - link "Get This Domain" [ref=e19] [cursor=pointer]:
+          - /url: https://www.godaddy.com/domainsearch/find?key=parkweb&utm_source=godaddy&utm_medium=parkedpages&utm_campaign=x_dom-broker_parkedpages_x_x_invest_a_001&tmskey=dpp_dbs&domainToCheck=mealexpress.com&isc=GPPTCOM&itc=parkedpage_landers
+      - generic [ref=e20]:
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - text: By Staff Writer
+              - button "Author information" [ref=e28] [cursor=pointer]:
+                - img [ref=e29]
+              - text: "| 2025-06-15"
+            - 'heading "Gjelina: California Cool in Venice Beach" [level=1] [ref=e31]'
+          - generic [ref=e32]:
+            - paragraph [ref=e33]: Since opening its doors on Abbot Kinney Boulevard, Gjelina has become a Venice Beach institution and a symbol of Los Angeles' laid-back, ingredient-driven dining scene. Known for its wood-fired pizzas, seasonal small plates, and bustling, rustic-chic atmosphere, Gjelina draws crowds from breakfast to late night.
+            - iframe [ref=e35]:
+              - region [ref=f3e2]:
+                - generic [ref=f3e4]:
+                  - generic [ref=f3e6]: Related searches
+                  - link "Venice Beach Restaurants Open" [ref=f3e8] [cursor=pointer]:
+                    - /url: https://www.searchhounds.com/search.html?src_url=https://www.searchhounds.com/articles/gjelina-california-cool-in-venice-beach.html?psystem%3DPW%26domain%3Dmealexpress.com&query=Venice+Beach+Restaurants+Open&rsToken=ChMI8tSOz5OfkgMVmFxsBh03YAIhEmcBlLqpjxL_0E59vTjp4xDsmmx5NnvWOUmeZRM-LgqQeuno1L88AtoG4ydj2KrftL8oGiiSQT0wM4bTeJeZXwGB3a9cC28oQzJDwkLykjGfPeUnbDv8HUP0JQYyStXxeFMxZObz6iseIAMyNQGxUlSqe7x-NzgHikoXTShcmlN93s58J_DWeuxT4xvcC3t-MkI7Ym_PLy0IKsy8IGlfMFWh&nb=0&rurl=https%3A%2F%2Fmealexpress.com%2F
+                    - generic [ref=f3e13]: Venice Beach Restaurants Open
+                  - link "Gjelina Menu" [ref=f3e16] [cursor=pointer]:
+                    - /url: https://www.searchhounds.com/search.html?src_url=https://www.searchhounds.com/articles/gjelina-california-cool-in-venice-beach.html?psystem%3DPW%26domain%3Dmealexpress.com&query=Gjelina+Menu&rsToken=ChMI8tSOz5OfkgMVmFxsBh03YAIhEmYBlLqpj6k79NUwTvfScTVSSumoG2qkI8yWwzOdqK-PxrymjJXSRQ52ZPYYyicmASPFYfxDTRVQzruw385xE1WEwxGmTpXh4vTld41lr0floJ_HDEs_T_0c4wfhzDFmx-iwmn1VYfogAzI1AbFSVKqKUEOQ7z45ZkSyxVnXNuiVedRA7Ma3GAGO8CC0D09VClFAZJpYDombdiYsv1gkMtQ&nb=0&rurl=https%3A%2F%2Fmealexpress.com%2F
+                    - generic [ref=f3e21]: Gjelina Menu
+                  - link "Venice Beach Dining" [ref=f3e24] [cursor=pointer]:
+                    - /url: https://www.searchhounds.com/search.html?src_url=https://www.searchhounds.com/articles/gjelina-california-cool-in-venice-beach.html?psystem%3DPW%26domain%3Dmealexpress.com&query=Venice+Beach+Dining&rsToken=ChMI8tSOz5OfkgMVmFxsBh03YAIhEmcBlLqpj766akBqg1vC97oJVQl4lcVgHbDpJ5Wf3Dndf4YckL-h5MEMzmSfNcvLyHsKjis6fM8GSfXpToBZ4OP-1sM8ZTWRqOcwnRKS1ZpWMdj83qdzD4zV4QkbW9Gh8HQ_x3q8v__eIAMyNQGxUlSq3DtW1vQTyh0PIVGOXpI1a_lgWz8JuAhJoZjjAyPjfkbWhvuKgOuH52mEf0Bh77wA&nb=0&rurl=https%3A%2F%2Fmealexpress.com%2F
+                    - generic [ref=f3e29]: Venice Beach Dining
+                  - link "Soul Food Restaurant on 120th and Halsted" [ref=f3e32] [cursor=pointer]:
+                    - /url: https://www.searchhounds.com/search.html?src_url=https://www.searchhounds.com/articles/gjelina-california-cool-in-venice-beach.html?psystem%3DPW%26domain%3Dmealexpress.com&query=Soul+Food+Restaurant+on+120th+and+Halsted&rsToken=ChMI8tSOz5OfkgMVmFxsBh03YAIhEmYBlLqpjx0zOT1Aia2WbeA_ZPhuOvfwwz8nfgF_xQd_X9sOQMR0UJcxT_vObh-p2s6uQtuZ7JsemD8DB6cgFlkqLUin7CokQtRzJevf3tbSdxi-9IolNTHuULm2eCf4pi8cOU3l1FggAzI1AbFSVKr_n1YiSGTuBZtn2fHPys978Sh-MvT-VhQSOYFHIjtVV59WgQa0BQ6ZUcqjrkWYFc4&nb=0&rurl=https%3A%2F%2Fmealexpress.com%2F
+                    - generic [ref=f3e37]: Soul Food Restaurant on 120th and Halsted
+                  - link "California Food Trends" [ref=f3e40] [cursor=pointer]:
+                    - /url: https://www.searchhounds.com/search.html?src_url=https://www.searchhounds.com/articles/gjelina-california-cool-in-venice-beach.html?psystem%3DPW%26domain%3Dmealexpress.com&query=California+Food+Trends&rsToken=ChMI8tSOz5OfkgMVmFxsBh03YAIhEmcBlLqpj4EZI801Lh8BbQuhDhQxy8XgCYchpInJJ4vSiwiwcgJFgp0F8lh3woXdaF7OuAKhX5mskgxh7rXNuHDIAsubCx72JpPzmZBYDQrN9ISGj92Sfi9TKMgPCUkYK_4yeH5DBt_EIAMyNQGxUlSqGiFUFs-_pHbSnPRqjhaOyhMot7VVialE2xycAbp7sUJx9dyBXR3A7qf0ZdRN6V50&nb=0&rurl=https%3A%2F%2Fmealexpress.com%2F
+                    - generic [ref=f3e45]: California Food Trends
+                  - link "Gjelina Restaurant" [ref=f3e48] [cursor=pointer]:
+                    - /url: https://www.searchhounds.com/search.html?src_url=https://www.searchhounds.com/articles/gjelina-california-cool-in-venice-beach.html?psystem%3DPW%26domain%3Dmealexpress.com&query=Gjelina+Restaurant&rsToken=ChMI8tSOz5OfkgMVmFxsBh03YAIhEmcBlLqpjyIqAgCWi8qXz7mNQ68hXbDYsgvcDQ_r43_y4StPu-K4rYhxWGs7n8WvLU8jgipqatmttmJPRBcxpMt5swOYZ7MKSxM3KQ6KfDwibxv9R6_DIUSRSI-lPV5jOspDuBLw_Vx9IAMyNQGxUlSq1M2dg7wm2uvTPu9xfqGxwGRGcSazYOshzcIvj6gN4UYu91khszkunblbBUi-R0Ad&nb=0&rurl=https%3A%2F%2Fmealexpress.com%2F
+                    - generic [ref=f3e53]: Gjelina Restaurant
+            - paragraph [ref=e36]: The menu is an ever-changing celebration of local California produce, with simple preparations that let flavors shine. Communal tables and a lively patio make every meal a social affair, while the kitchen's focus on sustainability and quality keeps food lovers coming back.
+            - paragraph [ref=e37]: Whether you're stopping in for a leisurely brunch, a vegetable-forward feast, or just a great pizza, Gjelina offers a quintessential taste of modern California cuisine in the heart of Venice.
+        - generic [ref=e39]:
+          - heading "Search" [level=3] [ref=e40]
+          - generic [ref=e41]:
+            - textbox "What are you looking for?" [ref=e43]
+            - button "Search" [ref=e44] [cursor=pointer]
+  - contentinfo [ref=e45]:
+    - generic [ref=e46]:
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - link "SearchHounds" [ref=e49] [cursor=pointer]:
+            - /url: /
+            - heading "SearchHounds" [level=3] [ref=e50]:
+              - img [ref=e51]
+              - text: SearchHounds
+          - paragraph [ref=e54]: Your comprehensive search directory for finding the best resources across multiple industries and topics.
+        - generic [ref=e55]:
+          - heading "Topics" [level=4] [ref=e56]
+          - list [ref=e57]:
+            - listitem [ref=e58]:
+              - link "Arts, Entertainment & Media" [ref=e59] [cursor=pointer]:
+                - /url: /topics/artsentertainment.html
+            - listitem [ref=e60]:
+              - link "Automotive & DMV Services" [ref=e61] [cursor=pointer]:
+                - /url: /topics/automotive.html
+            - listitem [ref=e62]:
+              - link "Education & Professional Development" [ref=e63] [cursor=pointer]:
+                - /url: /topics/education.html
+            - listitem [ref=e64]:
+              - link "Personal Finance & Money Management" [ref=e65] [cursor=pointer]:
+                - /url: /topics/finance.html
+            - listitem [ref=e66]:
+              - link "Food & Dining" [ref=e67] [cursor=pointer]:
+                - /url: /topics/foodanddining.html
+            - listitem [ref=e68]:
+              - link "Genealogy & Family History" [ref=e69] [cursor=pointer]:
+                - /url: /topics/genealogy.html
+            - listitem [ref=e70]:
+              - link "Industrial & Materials" [ref=e71] [cursor=pointer]:
+                - /url: /topics/industrial.html
+            - listitem [ref=e72]:
+              - link "Insurance Planning & Coverage Guide" [ref=e73] [cursor=pointer]:
+                - /url: /topics/insurance.html
+            - listitem [ref=e74]:
+              - link "Investment Strategies & Portfolio Management" [ref=e75] [cursor=pointer]:
+                - /url: /topics/investments.html
+            - listitem [ref=e76]:
+              - link "Medical & Healthcare Guide" [ref=e77] [cursor=pointer]:
+                - /url: /topics/medicalhealthcare.html
+            - listitem [ref=e78]:
+              - link "Real Estate Guide & Market Insights" [ref=e79] [cursor=pointer]:
+                - /url: /topics/realestate.html
+            - listitem [ref=e80]:
+              - link "Shopping & Consumer Guides" [ref=e81] [cursor=pointer]:
+                - /url: /topics/shopping.html
+            - listitem [ref=e82]:
+              - link "Amazing Travel Destinations" [ref=e83] [cursor=pointer]:
+                - /url: /topics/travel.html
+        - generic [ref=e84]:
+          - heading "Company" [level=4] [ref=e85]
+          - list [ref=e86]:
+            - listitem [ref=e87]:
+              - link "Privacy Policy" [ref=e88] [cursor=pointer]:
+                - /url: https://www.godaddy.com/agreements/showdoc?pageid=PRIVACY
+      - paragraph [ref=e90]: © 2026 SearchHounds. All rights reserved. | A comprehensive search directory platform.
+```
